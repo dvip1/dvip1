@@ -1,10 +1,14 @@
-# Hi, I’m Dvip Patel 👋
+<h1 align="center">Hi, I’m Dvip Patel <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="👋"></h1>
+
+<img align="right" width="40%" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Developer coding at a desk">
 
 I’m a software engineer in Mumbai. At [KVAR Technologies](https://kvartech.com/), I build software for factory floors. It collects sensor readings, routes alerts to the right team, and lets operators ask questions about production data in plain English.
 
-Outside work, I like finding out how much I can squeeze out of a small server. I also spend a suspicious amount of time making my Linux desktop save me a few keystrokes.
+Outside work, I like finding out how much I can squeeze out of a small server. I also spend a lot amount of time making my Linux desktop save me a few keystrokes.
 
 [Website](https://dvippatel.in) · [Blog](https://blogs.dvippatel.in) · [LinkedIn](https://www.linkedin.com/in/dvip-patel-23320a230/)
+
+<br clear="right">
 
 ## Projects
 
@@ -28,4 +32,12 @@ Outside work, I like finding out how much I can squeeze out of a small server. I
 
 ---
 
-[Instagram](https://www.instagram.com/dvip_patel/) · [X](https://twitter.com/PatelDvip) · [YouTube](https://www.youtube.com/@dvippatel9087/)
+<h3 align="center"><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" alt=""> Connect with me 🤝</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/dvip-patel-23320a230/"><img src="https://img.icons8.com/doodle/40/000000/linkedin--v2.png" alt="LinkedIn" width="40"></a>
+  <a href="https://github.com/dvip1"><img src="https://img.icons8.com/doodle/40/000000/github--v1.png" alt="GitHub" width="40"></a>
+  <a href="https://www.instagram.com/dvip_patel/"><img src="https://img.icons8.com/doodle/40/000000/instagram-new--v2.png" alt="Instagram" width="40"></a>
+  <a href="https://twitter.com/PatelDvip"><img src="https://img.icons8.com/doodle/40/000000/twitter-squared--v2.png" alt="X" width="40"></a>
+  <a href="https://www.youtube.com/@dvippatel9087/"><img src="https://img.icons8.com/doodle/40/000000/youtube--v2.png" alt="YouTube" width="40"></a>
+</p>
